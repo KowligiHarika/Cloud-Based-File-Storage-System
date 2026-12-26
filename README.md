@@ -1,5 +1,7 @@
 # Cloud-Based File Storage System
 
+**Live demo:** https://cloud-file-storage-demo.onrender.com
+
 A beginner-friendly Flask file manager with two modes:
 - **Local demo mode** (default): stores files on your computer; no Azure account needed.
 - **Azure mode**: stores files in Azure Blob Storage.
